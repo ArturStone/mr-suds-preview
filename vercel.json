@@ -142,22 +142,22 @@
     },
     {
       "source": "/mobile-auto-detailing-duncan",
-      "destination": "/",
+      "destination": "/car-detailing-duncan.html",
       "statusCode": 301
     },
     {
       "source": "/mobile-auto-detailing-duncan/",
-      "destination": "/",
+      "destination": "/car-detailing-duncan.html",
       "statusCode": 301
     },
     {
       "source": "/professional-mobile-auto-detailing-in-duncan-bc",
-      "destination": "/",
+      "destination": "/car-detailing-duncan.html",
       "statusCode": 301
     },
     {
       "source": "/professional-mobile-auto-detailing-in-duncan-bc/",
-      "destination": "/",
+      "destination": "/car-detailing-duncan.html",
       "statusCode": 301
     },
     {
